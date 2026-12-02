@@ -1,0 +1,1123 @@
+{
+  "name": "Gabon",
+  "slug": "gabon",
+  "iso2": "GA",
+  "accent": "#009E60",
+  "capital": "Libreville",
+  "officialName": "République gabonaise",
+  "tagline": "Libreville and the provinces, under President Brice Oligui Nguema.",
+  "population": "About 2.4 million",
+  "departmentsOnline": 20,
+  "languages": [
+    "French"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Oligui's executive is described with the 2023 takeover and the later presidency.",
+    "Province, department and commune.",
+    "CNAMGS, the education ministry and the oil ministry are not merged."
+  ],
+  "priorityServices": [
+    "defense",
+    "affaires-etrangeres",
+    "interieur",
+    "justice",
+    "economie",
+    "comptes-publics"
+  ],
+  "nationalFocus": "Keep the CNAMGS health file and the education-nationale file distinct, and keep oil and forests as their own ministries.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Département",
+      "Commune ou canton"
+    ],
+    "regions": [
+      {
+        "name": "Estuaire",
+        "districts": [
+          {
+            "name": "Libreville",
+            "areas": [
+              "Louis",
+              "Glass",
+              "Lalala"
+            ]
+          },
+          {
+            "name": "Komo-Mondah",
+            "areas": [
+              "Ntoum",
+              "Cocobeach"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Haut-Ogooué",
+        "districts": [
+          {
+            "name": "Franceville",
+            "areas": [
+              "Franceville",
+              "Moanda"
+            ]
+          },
+          {
+            "name": "Lékoni",
+            "areas": [
+              "Lékoni",
+              "Akiéni"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ogooué-Maritime",
+        "districts": [
+          {
+            "name": "Port-Gentil",
+            "areas": [
+              "Port-Gentil",
+              "Omboué"
+            ]
+          },
+          {
+            "name": "Ndougou",
+            "areas": [
+              "Gamba",
+              "Sette Cama"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Moyen-Ogooué",
+        "districts": [
+          {
+            "name": "Lambaréné",
+            "areas": [
+              "Lambaréné",
+              "Ndjolé"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ngounié",
+        "districts": [
+          {
+            "name": "Mouila",
+            "areas": [
+              "Mouila",
+              "Ndendé"
+            ]
+          },
+          {
+            "name": "Fougamou",
+            "areas": [
+              "Fougamou",
+              "Mandji"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Woleu-Ntem",
+        "districts": [
+          {
+            "name": "Oyem",
+            "areas": [
+              "Oyem",
+              "Bitam"
+            ]
+          },
+          {
+            "name": "Mitzic",
+            "areas": [
+              "Mitzic",
+              "Minvoul"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president, who took power in the August 2023 coup and was later elected, is head of state. The November 2026 heads list names no separate prime minister.",
+  "executive": "President Brice Oligui Nguema is head of state. The 30 November 2026 list of heads of government does not name a prime minister beside him. He came to power in the August 2023 military takeover and later stood as elected president. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Gabon services for President Brice Oligui Nguema: Santé and the CNAMGS, Éducation nationale, mines and petroleum, across the nine provinces from Libreville to Franceville.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brice_Oligui_Nguema",
+    "https://www.presidence.ga/"
+  ],
+  "ministries": [
+    {
+      "slug": "defense",
+      "name": "Ministère de la Défense (Defence)",
+      "description": "Ministère de la Défense (Defence) is the desk residents of République gabonaise use for Recensement militaire, Carte de réserviste, and Autorisation de zone. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Recensement militaire",
+          "description": "Recensement militaire is a live service of Ministère de la Défense (Defence). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte de réserviste",
+          "description": "Carte de réserviste is a live service of Ministère de la Défense (Defence). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation de zone",
+          "description": "Autorisation de zone is a live service of Ministère de la Défense (Defence). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Recensement militaire file was sent back because the name on the form does not match the civil register used by Ministère de la Défense (Defence).",
+        "The receipt for Carte de réserviste is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorisation de zone without travelling twice."
+      ],
+      "documentTips": [
+        "For Recensement militaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carte de réserviste, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Recensement militaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Défense (Defence). Ask whether Recensement militaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Recensement militaire with the name and date already held for Carte de réserviste."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorisation de zone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affaires-etrangeres",
+      "name": "Ministère des Affaires étrangères (Foreign Affairs)",
+      "description": "Ministère des Affaires étrangères (Foreign Affairs) is the desk residents of République gabonaise use for Passeport gabonais, Légalisation, and Carte consulaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Passeport gabonais",
+          "description": "Passeport gabonais is a live service of Ministère des Affaires étrangères (Foreign Affairs). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is a live service of Ministère des Affaires étrangères (Foreign Affairs). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte consulaire",
+          "description": "Carte consulaire is a live service of Ministère des Affaires étrangères (Foreign Affairs). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Passeport gabonais file was sent back because the name on the form does not match the civil register used by Ministère des Affaires étrangères (Foreign Affairs).",
+        "The receipt for Légalisation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Carte consulaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Passeport gabonais, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Légalisation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passeport gabonais",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Affaires étrangères (Foreign Affairs). Ask whether Passeport gabonais is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Passeport gabonais with the name and date already held for Légalisation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Carte consulaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interieur",
+      "name": "Ministère de l'Intérieur (Interior)",
+      "description": "Ministère de l'Intérieur (Interior) is the desk residents of République gabonaise use for Carte nationale d'identité, Attestation de résidence, and Autorisation de réunion. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Carte nationale d'identité",
+          "description": "Carte nationale d'identité is a live service of Ministère de l'Intérieur (Interior). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Attestation de résidence",
+          "description": "Attestation de résidence is a live service of Ministère de l'Intérieur (Interior). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation de réunion",
+          "description": "Autorisation de réunion is a live service of Ministère de l'Intérieur (Interior). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte nationale d'identité file was sent back because the name on the form does not match the civil register used by Ministère de l'Intérieur (Interior).",
+        "The receipt for Attestation de résidence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorisation de réunion without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte nationale d'identité, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Attestation de résidence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte nationale d'identité",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Intérieur (Interior). Ask whether Carte nationale d'identité is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte nationale d'identité with the name and date already held for Attestation de résidence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorisation de réunion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministère de la Justice (Justice)",
+      "description": "Ministère de la Justice (Justice) is the desk residents of République gabonaise use for Casier judiciaire, Certificat de nationalité, and Acte d'état civil. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is a live service of Ministère de la Justice (Justice). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificat de nationalité",
+          "description": "Certificat de nationalité is a live service of Ministère de la Justice (Justice). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Acte d'état civil",
+          "description": "Acte d'état civil is a live service of Ministère de la Justice (Justice). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Casier judiciaire file was sent back because the name on the form does not match the civil register used by Ministère de la Justice (Justice).",
+        "The receipt for Certificat de nationalité is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Acte d'état civil without travelling twice."
+      ],
+      "documentTips": [
+        "For Casier judiciaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Certificat de nationalité, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Casier judiciaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Justice (Justice). Ask whether Casier judiciaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Casier judiciaire with the name and date already held for Certificat de nationalité."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Acte d'état civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economie",
+      "name": "Ministère de l'Économie (Economy)",
+      "description": "Ministère de l'Économie (Economy) is the desk residents of République gabonaise use for Agrément d'investissement, Registre du commerce, and Code des investissements. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Agrément d'investissement",
+          "description": "Agrément d'investissement is a live service of Ministère de l'Économie (Economy). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is a live service of Ministère de l'Économie (Economy). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Code des investissements",
+          "description": "Code des investissements is a live service of Ministère de l'Économie (Economy). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Agrément d'investissement file was sent back because the name on the form does not match the civil register used by Ministère de l'Économie (Economy).",
+        "The receipt for Registre du commerce is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Code des investissements without travelling twice."
+      ],
+      "documentTips": [
+        "For Agrément d'investissement, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Registre du commerce, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agrément d'investissement",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Économie (Economy). Ask whether Agrément d'investissement is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Agrément d'investissement with the name and date already held for Registre du commerce."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Code des investissements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "comptes-publics",
+      "name": "Ministère des Comptes publics (Public Accounts)",
+      "description": "Ministère des Comptes publics (Public Accounts) is the desk residents of République gabonaise use for Numéro d'identification fiscale, Déclaration fiscale, and Quitus fiscal. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Numéro d'identification fiscale",
+          "description": "Numéro d'identification fiscale is a live service of Ministère des Comptes publics (Public Accounts). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Déclaration fiscale",
+          "description": "Déclaration fiscale is a live service of Ministère des Comptes publics (Public Accounts). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Quitus fiscal",
+          "description": "Quitus fiscal is a live service of Ministère des Comptes publics (Public Accounts). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Numéro d'identification fiscale file was sent back because the name on the form does not match the civil register used by Ministère des Comptes publics (Public Accounts).",
+        "The receipt for Déclaration fiscale is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Quitus fiscal without travelling twice."
+      ],
+      "documentTips": [
+        "For Numéro d'identification fiscale, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Déclaration fiscale, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Numéro d'identification fiscale",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Comptes publics (Public Accounts). Ask whether Numéro d'identification fiscale is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Numéro d'identification fiscale with the name and date already held for Déclaration fiscale."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Quitus fiscal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sante",
+      "name": "Ministère de la Santé (Health)",
+      "description": "Ministère de la Santé (Health) is the desk residents of République gabonaise use for Immatriculation CNAMGS, Carnet de vaccination, and Fiche de l'hôpital. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Immatriculation CNAMGS",
+          "description": "Immatriculation CNAMGS is a live service of Ministère de la Santé (Health). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carnet de vaccination",
+          "description": "Carnet de vaccination is a live service of Ministère de la Santé (Health). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fiche de l'hôpital",
+          "description": "Fiche de l'hôpital is a live service of Ministère de la Santé (Health). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Immatriculation CNAMGS file was sent back because the name on the form does not match the civil register used by Ministère de la Santé (Health).",
+        "The receipt for Carnet de vaccination is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Fiche de l'hôpital without travelling twice."
+      ],
+      "documentTips": [
+        "For Immatriculation CNAMGS, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carnet de vaccination, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Immatriculation CNAMGS",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Santé (Health). Ask whether Immatriculation CNAMGS is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Immatriculation CNAMGS with the name and date already held for Carnet de vaccination."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Fiche de l'hôpital."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministère de l'Éducation nationale (National Education)",
+      "description": "Ministère de l'Éducation nationale (National Education) is the desk residents of République gabonaise use for Inscription scolaire, Examen du baccalauréat, and Bourse scolaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Inscription scolaire",
+          "description": "Inscription scolaire is a live service of Ministère de l'Éducation nationale (National Education). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Examen du baccalauréat",
+          "description": "Examen du baccalauréat is a live service of Ministère de l'Éducation nationale (National Education). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bourse scolaire",
+          "description": "Bourse scolaire is a live service of Ministère de l'Éducation nationale (National Education). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Inscription scolaire file was sent back because the name on the form does not match the civil register used by Ministère de l'Éducation nationale (National Education).",
+        "The receipt for Examen du baccalauréat is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bourse scolaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Inscription scolaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Examen du baccalauréat, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription scolaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Éducation nationale (National Education). Ask whether Inscription scolaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Inscription scolaire with the name and date already held for Examen du baccalauréat."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bourse scolaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "enseignement-superieur",
+      "name": "Ministère de l'Enseignement supérieur (Higher Education)",
+      "description": "Ministère de l'Enseignement supérieur (Higher Education) is the desk residents of République gabonaise use for Inscription à l'Université Omar Bongo, Équivalence de diplôme, and Bourse d'études. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Inscription à l'Université Omar Bongo",
+          "description": "Inscription à l'Université Omar Bongo is a live service of Ministère de l'Enseignement supérieur (Higher Education). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Équivalence de diplôme",
+          "description": "Équivalence de diplôme is a live service of Ministère de l'Enseignement supérieur (Higher Education). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bourse d'études",
+          "description": "Bourse d'études is a live service of Ministère de l'Enseignement supérieur (Higher Education). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Inscription à l'Université Omar Bongo file was sent back because the name on the form does not match the civil register used by Ministère de l'Enseignement supérieur (Higher Education).",
+        "The receipt for Équivalence de diplôme is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bourse d'études without travelling twice."
+      ],
+      "documentTips": [
+        "For Inscription à l'Université Omar Bongo, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Équivalence de diplôme, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription à l'Université Omar Bongo",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Enseignement supérieur (Higher Education). Ask whether Inscription à l'Université Omar Bongo is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Inscription à l'Université Omar Bongo with the name and date already held for Équivalence de diplôme."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bourse d'études."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministère de l'Agriculture (Agriculture)",
+      "description": "Ministère de l'Agriculture (Agriculture) is the desk residents of République gabonaise use for Carte de producteur, Intrant agricole, and Encadrement rural. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Carte de producteur",
+          "description": "Carte de producteur is a live service of Ministère de l'Agriculture (Agriculture). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Intrant agricole",
+          "description": "Intrant agricole is a live service of Ministère de l'Agriculture (Agriculture). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Encadrement rural",
+          "description": "Encadrement rural is a live service of Ministère de l'Agriculture (Agriculture). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte de producteur file was sent back because the name on the form does not match the civil register used by Ministère de l'Agriculture (Agriculture).",
+        "The receipt for Intrant agricole is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Encadrement rural without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte de producteur, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Intrant agricole, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte de producteur",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Agriculture (Agriculture). Ask whether Carte de producteur is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte de producteur with the name and date already held for Intrant agricole."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Encadrement rural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eaux-forets",
+      "name": "Ministère des Eaux et Forêts (Waters and Forests)",
+      "description": "Ministère des Eaux et Forêts (Waters and Forests) is the desk residents of République gabonaise use for Permis forestier, Taxe d'abattage, and Plan d'aménagement forestier. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Permis forestier",
+          "description": "Permis forestier is a live service of Ministère des Eaux et Forêts (Waters and Forests). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Taxe d'abattage",
+          "description": "Taxe d'abattage is a live service of Ministère des Eaux et Forêts (Waters and Forests). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plan d'aménagement forestier",
+          "description": "Plan d'aménagement forestier is a live service of Ministère des Eaux et Forêts (Waters and Forests). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permis forestier file was sent back because the name on the form does not match the civil register used by Ministère des Eaux et Forêts (Waters and Forests).",
+        "The receipt for Taxe d'abattage is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plan d'aménagement forestier without travelling twice."
+      ],
+      "documentTips": [
+        "For Permis forestier, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Taxe d'abattage, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis forestier",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Eaux et Forêts (Waters and Forests). Ask whether Permis forestier is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permis forestier with the name and date already held for Taxe d'abattage."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plan d'aménagement forestier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mines",
+      "name": "Ministère des Mines (Mines)",
+      "description": "Ministère des Mines (Mines) is the desk residents of République gabonaise use for Titre minier, Autorisation d'exploitation de manganèse, and Certificat d'origine. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Mountain",
+      "services": [
+        {
+          "name": "Titre minier",
+          "description": "Titre minier is a live service of Ministère des Mines (Mines). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation d'exploitation de manganèse",
+          "description": "Autorisation d'exploitation de manganèse is a live service of Ministère des Mines (Mines). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificat d'origine",
+          "description": "Certificat d'origine is a live service of Ministère des Mines (Mines). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Titre minier file was sent back because the name on the form does not match the civil register used by Ministère des Mines (Mines).",
+        "The receipt for Autorisation d'exploitation de manganèse is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificat d'origine without travelling twice."
+      ],
+      "documentTips": [
+        "For Titre minier, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorisation d'exploitation de manganèse, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Titre minier",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Mines (Mines). Ask whether Titre minier is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Titre minier with the name and date already held for Autorisation d'exploitation de manganèse."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificat d'origine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "petrole",
+      "name": "Ministère du Pétrole (Oil)",
+      "description": "Ministère du Pétrole (Oil) is the desk residents of République gabonaise use for Contrat pétrolier, Autorisation d'exploration, and Licence de distribution. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Contrat pétrolier",
+          "description": "Contrat pétrolier is a live service of Ministère du Pétrole (Oil). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation d'exploration",
+          "description": "Autorisation d'exploration is a live service of Ministère du Pétrole (Oil). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licence de distribution",
+          "description": "Licence de distribution is a live service of Ministère du Pétrole (Oil). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Contrat pétrolier file was sent back because the name on the form does not match the civil register used by Ministère du Pétrole (Oil).",
+        "The receipt for Autorisation d'exploration is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Licence de distribution without travelling twice."
+      ],
+      "documentTips": [
+        "For Contrat pétrolier, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorisation d'exploration, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrat pétrolier",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Pétrole (Oil). Ask whether Contrat pétrolier is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Contrat pétrolier with the name and date already held for Autorisation d'exploration."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Licence de distribution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transports",
+      "name": "Ministère des Transports (Transport)",
+      "description": "Ministère des Transports (Transport) is the desk residents of République gabonaise use for Permis de conduire, Licence de transporteur, and Connaissement du port. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is a live service of Ministère des Transports (Transport). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licence de transporteur",
+          "description": "Licence de transporteur is a live service of Ministère des Transports (Transport). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Connaissement du port",
+          "description": "Connaissement du port is a live service of Ministère des Transports (Transport). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permis de conduire file was sent back because the name on the form does not match the civil register used by Ministère des Transports (Transport).",
+        "The receipt for Licence de transporteur is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Connaissement du port without travelling twice."
+      ],
+      "documentTips": [
+        "For Permis de conduire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licence de transporteur, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de conduire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Transports (Transport). Ask whether Permis de conduire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permis de conduire with the name and date already held for Licence de transporteur."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Connaissement du port."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "travaux",
+      "name": "Ministère des Travaux publics (Public Works)",
+      "description": "Ministère des Travaux publics (Public Works) is the desk residents of République gabonaise use for Marché de travaux, Réception de chantier, and Agrément BTP. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Marché de travaux",
+          "description": "Marché de travaux is a live service of Ministère des Travaux publics (Public Works). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réception de chantier",
+          "description": "Réception de chantier is a live service of Ministère des Travaux publics (Public Works). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Agrément BTP",
+          "description": "Agrément BTP is a live service of Ministère des Travaux publics (Public Works). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Marché de travaux file was sent back because the name on the form does not match the civil register used by Ministère des Travaux publics (Public Works).",
+        "The receipt for Réception de chantier is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Agrément BTP without travelling twice."
+      ],
+      "documentTips": [
+        "For Marché de travaux, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Réception de chantier, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Marché de travaux",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Travaux publics (Public Works). Ask whether Marché de travaux is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Marché de travaux with the name and date already held for Réception de chantier."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Agrément BTP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "travail",
+      "name": "Ministère du Travail (Labour)",
+      "description": "Ministère du Travail (Labour) is the desk residents of République gabonaise use for Déclaration CNSS, Contrat de travail, and Inspection du travail. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Déclaration CNSS",
+          "description": "Déclaration CNSS is a live service of Ministère du Travail (Labour). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Contrat de travail",
+          "description": "Contrat de travail is a live service of Ministère du Travail (Labour). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inspection du travail",
+          "description": "Inspection du travail is a live service of Ministère du Travail (Labour). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Déclaration CNSS file was sent back because the name on the form does not match the civil register used by Ministère du Travail (Labour).",
+        "The receipt for Contrat de travail is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Inspection du travail without travelling twice."
+      ],
+      "documentTips": [
+        "For Déclaration CNSS, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Contrat de travail, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration CNSS",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Travail (Labour). Ask whether Déclaration CNSS is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Déclaration CNSS with the name and date already held for Contrat de travail."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Inspection du travail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environnement",
+      "name": "Ministère de l'Environnement (Environment)",
+      "description": "Ministère de l'Environnement (Environment) is the desk residents of République gabonaise use for Étude d'impact, Certificat de conformité, and Parc national. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Leaf",
+      "services": [
+        {
+          "name": "Étude d'impact",
+          "description": "Étude d'impact is a live service of Ministère de l'Environnement (Environment). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificat de conformité",
+          "description": "Certificat de conformité is a live service of Ministère de l'Environnement (Environment). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Parc national",
+          "description": "Parc national is a live service of Ministère de l'Environnement (Environment). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Étude d'impact file was sent back because the name on the form does not match the civil register used by Ministère de l'Environnement (Environment).",
+        "The receipt for Certificat de conformité is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Parc national without travelling twice."
+      ],
+      "documentTips": [
+        "For Étude d'impact, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Certificat de conformité, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Étude d'impact",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Environnement (Environment). Ask whether Étude d'impact is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Étude d'impact with the name and date already held for Certificat de conformité."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Parc national."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affaires-sociales",
+      "name": "Ministère des Affaires sociales (Social Affairs)",
+      "description": "Ministère des Affaires sociales (Social Affairs) is the desk residents of République gabonaise use for Allocation sociale, Carte de personne handicapée, and Centre social. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Allocation sociale",
+          "description": "Allocation sociale is a live service of Ministère des Affaires sociales (Social Affairs). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte de personne handicapée",
+          "description": "Carte de personne handicapée is a live service of Ministère des Affaires sociales (Social Affairs). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Centre social",
+          "description": "Centre social is a live service of Ministère des Affaires sociales (Social Affairs). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Allocation sociale file was sent back because the name on the form does not match the civil register used by Ministère des Affaires sociales (Social Affairs).",
+        "The receipt for Carte de personne handicapée is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Centre social without travelling twice."
+      ],
+      "documentTips": [
+        "For Allocation sociale, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carte de personne handicapée, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Allocation sociale",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Affaires sociales (Social Affairs). Ask whether Allocation sociale is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Allocation sociale with the name and date already held for Carte de personne handicapée."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Centre social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energie",
+      "name": "Ministère de l'Énergie (Energy)",
+      "description": "Ministère de l'Énergie (Energy) is the desk residents of République gabonaise use for Branchement SEEG, Réclamation de facture, and Autorisation électrique. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Branchement SEEG",
+          "description": "Branchement SEEG is a live service of Ministère de l'Énergie (Energy). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réclamation de facture",
+          "description": "Réclamation de facture is a live service of Ministère de l'Énergie (Energy). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation électrique",
+          "description": "Autorisation électrique is a live service of Ministère de l'Énergie (Energy). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Branchement SEEG file was sent back because the name on the form does not match the civil register used by Ministère de l'Énergie (Energy).",
+        "The receipt for Réclamation de facture is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorisation électrique without travelling twice."
+      ],
+      "documentTips": [
+        "For Branchement SEEG, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Réclamation de facture, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Branchement SEEG",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Énergie (Energy). Ask whether Branchement SEEG is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Branchement SEEG with the name and date already held for Réclamation de facture."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorisation électrique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourisme",
+      "name": "Ministère du Tourisme (Tourism)",
+      "description": "Ministère du Tourisme (Tourism) is the desk residents of République gabonaise use for Licence d'agence, Classement d'hôtel, and Carte de guide. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Licence d'agence",
+          "description": "Licence d'agence is a live service of Ministère du Tourisme (Tourism). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Classement d'hôtel",
+          "description": "Classement d'hôtel is a live service of Ministère du Tourisme (Tourism). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte de guide",
+          "description": "Carte de guide is a live service of Ministère du Tourisme (Tourism). The counter in République gabonaise records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licence d'agence file was sent back because the name on the form does not match the civil register used by Ministère du Tourisme (Tourism).",
+        "The receipt for Classement d'hôtel is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Carte de guide without travelling twice."
+      ],
+      "documentTips": [
+        "For Licence d'agence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Classement d'hôtel, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence d'agence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Tourisme (Tourism). Ask whether Licence d'agence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licence d'agence with the name and date already held for Classement d'hôtel."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Carte de guide."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
